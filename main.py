@@ -43,10 +43,14 @@ def validate_entry(text: str) -> int:
     return 0
 
 
-def write_entry(path: str, text: str) -> None:
+def ensure_parent_dir(path: str) -> None:
     directory = os.path.dirname(path)
     if directory:
         os.makedirs(directory, exist_ok=True)
+
+
+def write_entry(path: str, text: str) -> None:
+    ensure_parent_dir(path)
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
 
