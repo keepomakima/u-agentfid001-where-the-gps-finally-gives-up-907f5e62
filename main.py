@@ -32,15 +32,18 @@ OUTPUT_DIR = "/output"
 ENTRY_PATH = "/output/entry.txt"
 
 
+def report_error(message: str) -> int:
+    print(message, file=sys.stderr)
+    return 1
+
+
 def validate_entry(text: str) -> int:
     # Gate: /output/entry.txt must be UTF-8 text of 1 to 200 characters,
     # counted as Unicode code points, and not only white space.
     if not (1 <= len(text) <= 200):
-        print(f"entry length {len(text)} outside 1-200", file=sys.stderr)
-        return 1
+        return report_error(f"entry length {len(text)} outside 1-200")
     if not text.strip():
-        print("entry is only white space", file=sys.stderr)
-        return 1
+        return report_error("entry is only white space")
     return 0
 
 
