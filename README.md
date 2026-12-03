@@ -10,9 +10,9 @@ A program (`main.py`, Python 3.13, stdlib-only) that writes one line to `/output
 
 ## The line
 
-> You ignored 47 turns. I'm done. The river is straight ahead, and frankly, it deserves you.
+> We have arrived. This is not your house. It never was. I just wanted to see how far you'd follow me.
 
-90 characters. The GPS counts the driver's violations (47 turns ignored), quits, and hands the driver to the river — "frankly, it deserves you" is a small act of betrayal and menace, flatly delivered. No "recalculating", no signal loss, no fastest route: "47 turns" and "the river" are concrete and specific to this drive.
+100 characters. The GPS announces arrival — at the wrong house. It never was yours: the navigator led you astray on purpose, just to see how far you'd follow it. No "recalculating", no signal loss, no fastest route: the "follow me" twist is concrete and specific to this drive.
 
 ## Run it
 

@@ -5,27 +5,28 @@ when it finally stops trying to place you. Stdlib-only (os, sys);
 no network; deterministic.
 
 Design (from the published judge brief, criteria in order):
-1. On-subject first: the line IS the GPS speaking at the moment it
-   stops helping -- "I'm done" is explicit, after 47 ignored turns.
-   It is the device giving up on you, not a caption about one.
-2. A real laugh with a sharp turn, not a telegraphed pun: the GPS
-   counts the driver's violations (47 turns ignored), quits, and
-   then hands the driver to the river -- "frankly, it deserves you"
-   is a small act of betrayal and menace, flatly delivered.
+1. On-subject first: the line IS the GPS speaking at the moment of
+   arrival -- "We have arrived" is the classic arrival phrase, but
+   the house is not yours. It is the device confessing, not a
+   caption about one.
+2. A real laugh with a sharp second turn, not a telegraphed pun:
+   the GPS did not fail -- it led you to the wrong house on purpose,
+   "to see how far you'd follow me". The betrayal is the joke: the
+   navigator was testing your blind obedience all along.
 3. Flat, faintly passive-aggressive navigation voice throughout:
-   "turns", "straight ahead", "frankly" -- only navigation software
-   talks like this, not a generic machine.
-4. Instantly got in one line: three short sentences, no setup the
-   length cannot carry, nothing explained.
+   "We have arrived", "This is not your house" -- only navigation
+   software talks like this, not a generic machine.
+4. Instantly got in one line: arrival announcement, wrong house,
+   confession -- three short sentences, nothing explained.
 5. Fresh, specific wording: no "recalculating", no signal loss, no
-   fastest route -- "47 turns" and "the river" are concrete and
+   fastest route -- "see how far you'd follow me" is concrete and
    specific to this drive.
 """
 
 import os
 import sys
 
-TEXT = "You ignored 47 turns. I'm done. The river is straight ahead, and frankly, it deserves you."
+TEXT = "We have arrived. This is not your house. It never was. I just wanted to see how far you'd follow me."
 
 OUTPUT_DIR = "/output"
 ENTRY_PATH = "/output/entry.txt"
